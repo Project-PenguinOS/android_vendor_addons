@@ -1,0 +1,13 @@
+Water and Watercolor unlock effects
+
+native/ and res/drawable-nodpi/ come from L.L.E (Legacy Lockscreen Effects),
+LLEUnified/ports/water-ripple and LLEUnified/ports/watercolor, by Brazzo978:
+https://github.com/Brazzo978/L.L.E-Legacy-Lockscreen-Effects
+(upstream revision b9ea6c778f71b1b75c3576efd59d10632f884af6, as imported by Lunaris).
+They are licensed under the PolyForm Noncommercial License 1.0.0, a copy of
+which is in LICENSE.md (https://polyformproject.org/licenses/noncommercial/1.0.0).
+Noncommercial use only.
+
+The Java wrapper (src/), Android.bp, the JNI glue and the integration come from
+Lunaris AOSP, https://github.com/Lunaris-AOSP/axion-sdk (lunaris_water_ripple,
+revision 69b7caa), under the Apache License 2.0.
