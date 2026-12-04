@@ -55,6 +55,7 @@
         <item>udfps_rog_pulsar_recognizing_anim</item>
         <item>udfps_rog_supernova_recognizing_anim</item>
         <item>breathing</item>
+        <item>water_ripple</item>
     </string-array>
 
     <string-array translatable="false" name="udfps_animation_previews">
@@ -96,6 +97,7 @@
         <item>asus_udfps_anim_2_35</item>
         <item>asus_udfps_anim_3_25</item>
         <item>breathing_anim_13</item>
+        <item>water_ripple</item>
     </string-array>
 
     <string-array translatable="false" name="udfps_animation_titles">
@@ -137,6 +139,7 @@
         <item>Pulsar</item>
         <item>Supernova</item>
         <item>Breathing</item>
+        <item>Water ripple</item>
     </string-array>
 
 </resources>
